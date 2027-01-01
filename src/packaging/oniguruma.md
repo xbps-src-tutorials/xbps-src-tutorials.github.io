@@ -270,7 +270,7 @@ oniguruma>=6.8.1_1
 It depends on `oniguruma>=6.8.1_1` even though the template doesn't even have a
 `depends` field. How is that possible?
 
-Each program remembers what shared libraries it has been linked with. It
+Each program remembers which shared libraries it was linked against. It
 remembers the SONAME of the linked library.
 
 You can query the SONAMEs a library provides with `objdump`
